@@ -1,6 +1,6 @@
-# Use this!
+# Welcome!
 Welcome to the coding page! Here will guide you in coding.
-# Python
+## Python
 Python is perfect for beginners, and really intuitive.
 Here are some code snippets:
 ```
